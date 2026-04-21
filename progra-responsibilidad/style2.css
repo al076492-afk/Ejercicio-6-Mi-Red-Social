@@ -1,0 +1,288 @@
+body{
+    background-color: #181818;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.layout{
+    border: 2px solid #181818;
+    border-width: 1px;
+    margin-top: 1%;
+    height: auto;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    align-items: stretch;
+}
+
+.encabezado{
+    font-family: Arial;
+    background-color: #000000;
+    display: inline-block;
+    font-size: 2rem;
+    padding: 0.5rem 1rem;
+    position: sticky;
+    top:0;
+    color: white;
+    text-decoration: none;
+    }
+
+#principal{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 15px;
+
+}
+
+.contenedor{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-direction: row;
+}
+
+.cuadro{
+  width: 40vh;
+  height: 62vh;
+  border: 3px solid rgb(255, 255, 255);
+  border-radius: 15px;
+  display: inline-block;
+  vertical-align: left;
+  margin-left: 1%;
+  overflow: hidden;
+  margin-top:0%;
+  text-align: top;
+}
+
+.texto{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(0.9rem, 2vw, 1.2rem);
+    border: 2px solid rgb(255, 255, 255);
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    min-width: 0;
+    height: 58vh;
+    max-height: 62vh;
+    margin-top: 2%;
+    margin-bottom: 2%;
+    margin-left: 0%;
+    padding: 0.3rem 1rem 2rem 1rem;
+    color: white;
+    overflow-y: auto;
+
+}
+
+.texto h2{
+    margin-top: 0;
+    margin-bottom: 0.3rem;
+}
+
+.texto p{
+    margin-top: 0;
+    margin-bottom: 0.3rem;
+}
+.descripcion{
+    display: flex;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-weight: bold;
+    color: white;
+    margin-bottom: 0%;
+}
+
+.banner{
+    position: sticky;
+    background-color: rgb(203, 202, 202);
+    display: block;
+    font-size: 2rem;
+    font-weight: 200px;
+    padding: 1rem;
+    
+}
+.galeria{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-left: auto;
+    margin-right: 1%;
+    margin-top: 2%;
+    padding: 1rem;
+    color: white;
+    margin-right: 1%;
+    border: 1px solid white;
+    background-color: rgb(42, 42, 42);
+    height: 58vh;
+}
+
+
+
+.perfil{
+    width: 100%;
+    min-width: 150px;
+    max-width: 22vh;
+    display: flex;
+    flex-direction: column;
+    border: 2px solid white;
+    border-radius: 10px;
+    text-align: center;
+    overflow: hidden;
+}
+
+.perfil img{
+    max-width: 100%;
+    height: auto;          
+    max-height: 200px;     
+    object-fit: cover;
+    border-bottom: 1px solid white;
+    display: block;        
+}
+
+.perfil p{
+    margin: 10px 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.9rem;
+    white-space: normal;
+    word-break: break-word;
+}
+
+.PiePagina{
+border: solid white;
+border-width: 1px;
+display: block;
+margin-top: auto;
+padding: 0.5rem;
+text-align: center;
+color: white;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+.linea-horizontal{
+    border-top: 3px solid white;
+    margin: 1% 0;
+}
+.fotos{
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-size: 250%;
+}
+
+.img{
+display: flex;
+ justify-content: center;
+  gap: 15px;   
+  margin: 20px auto;
+  flex-wrap: wrap;
+  padding: 0 20px;
+  margin-top: 0%;
+  margin-bottom: 4%;}
+
+.kebim{
+border-top: 1%;
+  width: clamp(150px, 22vw, 300px);
+  height: clamp(150px, 22vw, 300px);
+  object-fit: cover;    
+  border-radius: 10px;
+  border: 1px solid white;
+  flex-shrink: 0;
+}
+.fany{
+border-top: 1%;
+  width: clamp(150px, 22vw, 300px);
+  height: clamp(150px, 22vw, 300px);
+  object-fit: cover;    
+  border-radius: 10px;
+  border: 1px solid white;
+  flex-shrink: 0;
+}
+.mily{
+border-top: 1%;
+  width: clamp(150px, 22vw, 300px);
+  height: clamp(150px, 22vw, 300px);
+  object-fit: cover;    
+  border-radius: 10px;
+  border: 1px solid white;
+  flex-shrink: 0;
+}
+
+.amigos{
+    margin-bottom: 0%;
+    margin-top: 0%;
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+@media screen and (max-width: 750px){
+    .layout{
+        flex-direction: column;
+    }
+
+    .texto{
+        flex-basis: 40vh;
+        margin-right: 1%;
+        height: 50vh;
+        
+    } 
+
+    .cuadro{
+        flex-basis: 35vh;
+        height: 53vh ;
+    
+    }
+
+    .principal{
+        height: 100%;
+    }
+
+
+    .galeria{
+        display: none; 
+       }
+
+
+
+    .linea-horizontal{
+         transform: rotate(90deg);
+         width: 9vh;
+         margin: 0;
+         margin-left: -30px;
+    }
+
+    .fotos .linea-horizontal{
+        transform: rotate(180deg);
+        width: 112%;
+        align-items: center;
+        margin-top: 3%;
+        }
+
+
+
+} 
+.btn{
+  display: inline-block;       
+  padding: 5px 10px;
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  text-decoration: none;    
+  max-width: auto;
+  max-height: auto;
+  text-decoration: none;
+  color: inherit;
+}
+
+.btn img {
+  display: block;         
+  width: 150px;            
+  height: 150px;
+  object-fit: cover;
+  border-radius: 10px;
+  
+}
